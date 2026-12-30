@@ -688,6 +688,7 @@
   .card,.pricing-card,.az-body,.model-card{min-width:0}
   .prompt-box,p code,td{overflow-wrap:anywhere}
   .code-block pre{overflow-x:auto}
+  p code,td code{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -716,7 +717,14 @@
      HERO
 ═══════════════════════════════════════════ -->
 <div class="hero">
-  <div class="hero-eyebrow">AI Learning Series · Guide 16 · The Visual Lab</div>
+  <div style="display:flex; align-items:center; gap:14px; margin-bottom:16px;">
+    <div style="width:46px; height:46px; border-radius:11px; flex:none; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:1.3rem; background:var(--coral); color:var(--bg); font-family:var(--font-head);">M</div>
+    <div>
+      <div style="font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase; opacity:0.65; margin-bottom:3px; color:var(--text-muted);">AI Learning Series · Guide 16</div>
+      <div style="font-family:var(--font-head); font-weight:700; font-size:1.3rem; color:var(--text);">The <span style="color:var(--gold);">Midjourney</span> Guide</div>
+    </div>
+  </div>
+  <div class="hero-eyebrow">The Visual Lab · Beginner's Guide</div>
   <h1>Turn words into<br><em>images</em></h1>
   <p>Midjourney is an AI image generator. You describe what you want in plain English — a subject, a style, a mood — and it creates it. This guide explains how to do that well.</p>
   <div class="hero-stats">
@@ -733,21 +741,1093 @@
       <div class="hero-stat-label">Starting Price</div>
     </div>
     <div class="hero-stat">
-      <div class="hero-stat-val">No free plan</div>
+      <div class="hero-stat-val">No free tier</div>
       <div class="hero-stat-label">Checked Dec 2026</div>
     </div>
   </div>
 </div>
 
-<div id="tab-overview" class="tab-content active"><div class="container"><div class="section-label">What it is</div><h2>Pictures from words</h2><p>Midjourney turns a text description into pictures. You write what you want to see. It makes several options. You pick one and improve it.</p><div class="callout"><div class="callout-icon">◈</div><div class="callout-body"><p><strong>The analogy:</strong> You brief an illustrator: "a misty mountain at dawn, like a Japanese woodblock print". A few moments later you get four sketches to choose from.</p></div></div><h3>What it is good at</h3><div class="card-grid"><div class="card card-coral"><h4>Concept art</h4><p>Characters, places and moods for stories and games.</p></div><div class="card"><h4>Photo-like images</h4><p>Product, food and building shots for mock-ups.</p></div><div class="card"><h4>Design exploring</h4><p>Mood boards, textures and early logo ideas.</p></div><div class="card"><h4>Art styles</h4><p>Watercolour, engraving, oil paint and many more.</p></div></div><h3>Where it struggles</h3><div class="table-wrap"><table><thead><tr><th>Limit</th><th>What to do</th></tr></thead><tbody><tr><td>Exact counts and positions</td><td>Keep scenes simple and try again.</td></tr><tr><td>The same character every time</td><td>Use the Edit Model with reference images.</td></tr><tr><td>Long or exact text</td><td>V9 is much better, but read every word. Fix logos in a design tool.</td></tr><tr><td>Real facts</td><td>A realistic picture is not evidence that something happened.</td></tr></tbody></table></div><h3>How it works, simply</h3><p>It learned by looking at many pictures with descriptions. To make one, it starts from random noise, like TV static. Step by step it cleans the noise toward your words. This is called <strong>diffusion</strong>. That is why the same prompt gives different results.</p><div class="callout callout-gold"><div class="callout-icon">△</div><div class="callout-body"><p><strong>Rights and honesty:</strong> Midjourney lets paying users use their images, with rules by company size. Law on training data and ownership is still disputed, and film studios have sued Midjourney over their characters. Do not copy protected characters or imitate real people.</p></div></div></div></div>
-<div id="tab-start" class="tab-content"><div class="container"><div class="section-label">Setup</div><h2>Getting your first image</h2><div class="sub-nav"><button class="sub-tab active" onclick="switchSub('start', 'web')">Web Interface</button><button class="sub-tab" onclick="switchSub('start', 'discord')">Discord</button><button class="sub-tab" onclick="switchSub('start', 'first')">Your First Image</button></div><div id="start-web" class="sub-content active"><h3>Start at midjourney.com</h3><ol class="step-list"><li><div class="step-body"><strong>Sign in.</strong> Use a Google or Discord account. You need a paid plan.</div></li><li><div class="step-body"><strong>Type in the Imagine bar.</strong> Describe your picture and press Enter.</div></li><li><div class="step-body"><strong>Watch the preview.</strong> You can see the images forming.</div></li><li><div class="step-body"><strong>Open a result.</strong> Vary it, upscale it to 4K or edit it.</div></li><li><div class="step-body"><strong>Set your defaults.</strong> The Image menu holds shape, version, resolution and more.</div></li></ol></div><div id="start-discord" class="sub-content"><h3>The older route</h3><p>Midjourney also runs inside the Discord chat app.</p><div class="code-block"><div class="code-label">Discord prompt</div><pre><span class="kw">/imagine</span> prompt: <span class="str">a lone lighthouse at dusk, oil painting</span></pre></div><div class="table-wrap"><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody><tr><td>/imagine</td><td>Make images</td></tr><tr><td>/settings</td><td>Change your defaults</td></tr><tr><td>/info</td><td>See your plan and time left</td></tr></tbody></table></div><div class="callout"><div class="callout-icon">◈</div><div class="callout-body"><p><strong>Beginners:</strong> Use the website. It is simpler, and some newer features, such as Draft, are only there.</p></div></div></div><div id="start-first" class="sub-content"><h3>One simple prompt</h3><div class="prompt-box"><span class="subject">a ceramic mug of coffee on a wooden table</span>, <span class="style">morning light, soft shadows, food photography</span></div><ol class="step-list"><li><div class="step-body"><strong>Look at the options.</strong> Which is closest to what you meant?</div></li><li><div class="step-body"><strong>Vary it</strong> to explore near that idea.</div></li><li><div class="step-body"><strong>Change one thing</strong> in the prompt, such as the light.</div></li><li><div class="step-body"><strong>Upscale</strong> only the one you will use.</div></li></ol><h3>Prompts improve in rounds</h3><div class="table-wrap"><table><thead><tr><th>Round</th><th>What you do</th></tr></thead><tbody><tr><td>1. Generate</td><td>A short prompt. See what it assumes.</td></tr><tr><td>2. Judge</td><td>Name one thing that is wrong: light, angle, mood or clutter.</td></tr><tr><td>3. Change</td><td>Edit only that part, so you learn what it did.</td></tr><tr><td>4. Vary</td><td>Make variations of the closest image.</td></tr><tr><td>5. Finish</td><td>Upscale, then fix details in an editor.</td></tr></tbody></table></div><div class="callout"><div class="callout-icon">◈</div><div class="callout-body"><p><strong>GPU time:</strong> Each job uses time on Midjourney's computers. A <strong>GPU</strong> is the chip that draws the picture. Fast mode uses your monthly hours. Relax mode is slower and unlimited for images from the Standard plan up.</p></div></div></div></div></div>
-<div id="tab-prompting" class="tab-content"><div class="container"><div class="section-label">Craft</div><h2>Writing prompts that work</h2><div class="sub-nav"><button class="sub-tab active" onclick="switchSub('pr', 'basics')">Basics</button><button class="sub-tab" onclick="switchSub('pr', 'structure')">Prompt Structure</button><button class="sub-tab" onclick="switchSub('pr', 'advanced')">Advanced</button><button class="sub-tab" onclick="switchSub('pr', 'video')">Video</button></div><div id="pr-basics" class="sub-content active"><h3>Describe the picture, not your wish</h3><p>Name what should be visible. Concrete words beat vague praise.</p><div class="table-wrap"><table><thead><tr><th>Weak</th><th>Better</th></tr></thead><tbody><tr><td>a nice city</td><td>a narrow Dutch canal street in winter fog</td></tr><tr><td>make it amazing</td><td>warm window light, wet cobblestones</td></tr><tr><td>no cars</td><td>add <span class="param-tag">--no cars</span></td></tr></tbody></table></div><div class="callout"><div class="callout-icon">◈</div><div class="callout-body"><p><strong>New in V9:</strong> Prompts can be up to four times longer than before. Longer is only better if every line adds something.</p></div></div></div><div id="pr-structure" class="sub-content"><h3>Four ingredients</h3><div class="table-wrap"><table><thead><tr><th>Part</th><th>Example</th></tr></thead><tbody><tr><td>Subject</td><td>an old fisherman mending a net</td></tr><tr><td>Medium or style</td><td>documentary photograph</td></tr><tr><td>Mood</td><td>quiet, patient</td></tr><tr><td>Light</td><td>low evening sun from the side</td></tr></tbody></table></div><div class="prompt-box"><span class="subject">an old fisherman mending a net</span>, <span class="style">documentary photograph, quiet mood, low evening sun</span> <span class="param">--ar 3:2</span></div><div class="callout"><div class="callout-icon">◈</div><div class="callout-body"><p><strong>The analogy:</strong> It is a film director's note: who, how it looks, how it feels, where the light is.</p></div></div><p>Settings, called <strong>parameters</strong>, always go at the end.</p></div><div id="pr-advanced" class="sub-content"><h3>Steer with references</h3><p><strong>Style reference</strong> borrows the look of an image, not its content.</p><div class="prompt-box"><span class="subject">a street food market</span> <span class="param">--sref random</span></div><p>Keep the style code you like and reuse it for a matching set.</p><h3>Edit Model</h3><p>Upload up to four reference images and describe the change in words. It replaces Omni Reference, Character Reference and Retexture. Edits of V9 images run on the V8.2 Edit Model, so the result is a V8.2 image.</p><h3>Thinking mode</h3><p>Add <span class="param-tag">--thinking</span> for tricky requests, such as layouts with a lot of text. It costs more time: about 2.5 minutes instead of 1 for a standard image.</p><div class="prompt-box"><span class="subject">a clear poster explaining the water cycle, four labelled steps</span> <span class="param">--thinking --ar 2:3</span></div><div class="callout"><div class="callout-icon">◈</div><div class="callout-body"><p><strong>Personalization:</strong> Personalization and mood boards teach Midjourney your taste. They are useful once you know what you like.</p></div></div></div><div id="pr-video" class="sub-content"><h3>Make a still image move</h3><p>Midjourney video starts from a picture: one you made or one you upload. Press <strong>Animate</strong>.</p><div class="table-wrap"><table><thead><tr><th>Setting</th><th>What to know</th></tr></thead><tbody><tr><td>Length</td><td>Starts at 5 seconds. Each extend adds about 4, up to 21 seconds.</td></tr><tr><td>Motion</td><td>Low (default) is calm. High moves more and breaks more often.</td></tr><tr><td>Loop and end frame</td><td><span class="param-tag">--loop</span> returns to the start. <span class="param-tag">--end</span> sets a last picture.</td></tr><tr><td>Resolution</td><td>SD 480p, or HD 720p from the Standard plan up.</td></tr><tr><td>Cost</td><td>One job of 4 clips: about 8 GPU minutes in SD, 26 in HD.</td></tr><tr><td>Sound</td><td>None. Add it in a video editor.</td></tr></tbody></table></div><div class="prompt-box"><span class="subject">slow steam rising from the cup, leaves move gently</span> <span class="param">--motion low</span></div><div class="callout"><div class="callout-icon">◈</div><div class="callout-body"><p><strong>Tip:</strong> Describe the movement, not the picture again. The picture is already there.</p></div></div></div></div></div>
-<div id="tab-parameters" class="tab-content"><div class="container"><div class="section-label">Controls</div><h2>Parameters</h2><p>Parameters are small switches after your words. You write two dashes, the name and sometimes a value.</p><div class="table-wrap"><table><thead><tr><th>Parameter</th><th>What it does</th><th>Range or note</th></tr></thead><tbody><tr><td><span class="param-tag">--ar 16:9</span></td><td>Shape of the image</td><td>Default 1:1. Up to 14:1 (4:1 in HD).</td></tr><tr><td><span class="param-tag">--s 100</span></td><td>Stylize: how much of its own taste it adds</td><td>0 to 1000. Low follows you more closely.</td></tr><tr><td><span class="param-tag">--c 20</span></td><td>Chaos: how different the options are</td><td>0 to 100</td></tr><tr><td><span class="param-tag">--w 250</span></td><td>Weird: unusual looks</td><td>0 to 3000</td></tr><tr><td><span class="param-tag">--raw</span></td><td>Less automatic polish</td><td>On or off</td></tr><tr><td><span class="param-tag">--no text</span></td><td>Leave something out</td><td>List with commas</td></tr><tr><td><span class="param-tag">--seed 42</span></td><td>Same starting noise, for testing</td><td>Results are nearly, not exactly, the same</td></tr><tr><td><span class="param-tag">--sref</span></td><td>Copy a style</td><td>Image link, code or random</td></tr><tr><td><span class="param-tag">--sw 100</span></td><td>Strength of the style reference</td><td>Used with --sref</td></tr><tr><td><span class="param-tag">--iw 1</span></td><td>Weight of an image you add to the prompt</td><td>Higher follows the image more</td></tr><tr><td><span class="param-tag">--tile</span></td><td>Seamless repeating pattern</td><td>V9 adds --tile x and --tile y</td></tr><tr><td><span class="param-tag">--draft</span></td><td>Quick, cheap rough versions</td><td>About half a GPU minute</td></tr><tr><td><span class="param-tag">--hd</span></td><td>Higher resolution</td><td>About 2 GPU minutes, double SD</td></tr><tr><td><span class="param-tag">--v 8.2</span></td><td>Use an older version</td><td>Handy to compare</td></tr></tbody></table></div><div class="callout callout-gold"><div class="callout-icon">△</div><div class="callout-body"><p><strong>Not in V9:</strong> Omni Reference, the quality setting, Turbo mode, Niji and multi-prompts with :: do not work in V9. Old prompts that use them need changes.</p></div></div><h3>Three recipes</h3><p>Natural product photo:</p><div class="prompt-box"><span class="subject">a blue ceramic mug on linen</span>, <span class="style">soft window light, product photograph</span> <span class="param">--ar 4:5 --raw --s 50</span></div><p>Wild idea hunting:</p><div class="prompt-box"><span class="subject">a library inside a whale</span> <span class="param">--c 40 --w 500 --draft</span></div><p>Repeating wallpaper:</p><div class="prompt-box"><span class="subject">small ferns and beetles</span>, <span class="style">botanical engraving</span> <span class="param">--tile</span></div></div></div>
-<div id="tab-models" class="tab-content"><div class="container"><div class="section-label">Versions</div><h2>Models</h2><p>A <strong>model version</strong> is one generation of the engine. The same prompt can look very different between versions.</p><div class="model-grid"><div class="model-card"><div class="model-version">V7</div><div class="model-date">April 2025</div><p class="model-desc">Added Draft Mode. Still selectable for a familiar look.</p></div><div class="model-card"><div class="model-version">V8.1</div><div class="model-date">April 2026</div><p class="model-desc">Faster and more faithful to the prompt, with native 2K.</p></div><div class="model-card"><div class="model-version">V8.2</div><div class="model-date">Default 24 July to 8 December 2026</div><p class="model-desc">Brought the new Edit Model. V9 edits still use it.</p></div><div class="model-card current"><div class="model-version">V9</div><div class="model-date">Default since 9 December 2026</div><p class="model-desc">Longer prompts, much better text, Thinking mode, live preview and a 4K upscaler.</p></div></div><div class="callout"><div class="callout-icon">◈</div><div class="callout-body"><p><strong>Trade-off:</strong> HD images cost more in V9: about 2 GPU minutes instead of 1.3 in V8.2. Work in SD or Draft while you explore.</p></div></div><p>Keep an old favourite project on the version that made it. Add <span class="param-tag">--v 8.2</span> or choose it in the menu.</p></div></div>
-<div id="tab-uses" class="tab-content"><div class="container"><div class="section-label">In practice</div><h2>Use cases</h2><div class="sub-nav"><button class="sub-tab active" onclick="switchSub('uses', 'design')">Design and Brand</button><button class="sub-tab" onclick="switchSub('uses', 'photo')">Photo-like Images</button><button class="sub-tab" onclick="switchSub('uses', 'content')">Content and Writing</button><button class="sub-tab" onclick="switchSub('uses', 'limits')">Where It Fails</button></div><div id="uses-design" class="sub-content active"><h3>Early design work</h3><p>Use it to show directions fast, not to deliver final artwork.</p><div class="card-grid"><div class="card card-coral"><h4>Mood boards</h4><p>Make a matching set with one style code.</p></div><div class="card"><h4>Logo ideas</h4><p>Collect rough shapes. A designer redraws the chosen one as a vector.</p></div><div class="card"><h4>Patterns</h4><p>Use tile for fabric, wallpaper and backgrounds.</p></div></div><div class="prompt-box"><span class="subject">wellness brand photography, linen and ceramic</span>, <span class="style">soft morning light, editorial style</span> <span class="param">--ar 3:2 --sref random</span></div><div class="callout"><div class="callout-icon">◈</div><div class="callout-body"><p><strong>File type:</strong> You get pixel images (PNG or JPG), not vectors. Large print or logos need redrawing.</p></div></div></div><div id="uses-photo" class="sub-content"><h3>Shots that are hard to take</h3><div class="table-wrap"><table><thead><tr><th>Use</th><th>Watch out for</th></tr></thead><tbody><tr><td>Products not yet made</td><td>Glass and shiny surfaces can look wrong.</td></tr><tr><td>Interiors and buildings</td><td>It does not know real sizes or building rules.</td></tr><tr><td>Places and travel</td><td>You get a mood, not an accurate record of a landmark.</td></tr></tbody></table></div><div class="prompt-box"><span class="subject">amber glass serum bottle on a white surface</span>, <span class="style">studio photograph, soft diffused light</span> <span class="param">--ar 4:5 --raw --hd</span></div></div><div id="uses-content" class="sub-content"><h3>Pictures for your words</h3><div class="card-grid"><div class="card card-coral"><h4>Article headers</h4><p>Keep one style across a series.</p></div><div class="card"><h4>Social posts</h4><p>Check hands, text and merged objects before posting.</p></div><div class="card"><h4>Game and story art</h4><p>Explore characters and worlds, then brief an artist.</p></div></div></div><div id="uses-limits" class="sub-content"><h3>Plan around these</h3><div class="table-wrap"><table><thead><tr><th>Task</th><th>Why</th><th>Do this instead</th></tr></thead><tbody><tr><td>Charts and data graphics</td><td>Numbers and labels can be invented</td><td>Use a charting tool</td></tr><tr><td>Exact brand assets</td><td>Logos and fonts get bent</td><td>Place the real files yourself</td></tr><tr><td>Real people</td><td>Unreliable and often not fair to them</td><td>Get a photo with permission</td></tr><tr><td>Exact layouts</td><td>Positions drift</td><td>Build it in a design tool</td></tr></tbody></table></div><div class="callout callout-gold"><div class="callout-icon">△</div><div class="callout-body"><p><strong>Say it is AI:</strong> Some clients, contests and publications ban AI images. Passing one off as hand-made can break rules and trust.</p></div></div></div></div></div>
-<div id="tab-az" class="tab-content"><div class="container"><div class="section-label">Worked example</div><h2>Verdana Coffee Co.</h2><p>Verdana Coffee Co. needs a visual direction. Priya builds it in eight steps.</p><div class="az-header open" onclick="toggleAZ(this)"><div class="az-step">1</div><div class="az-title">Pick a plan</div><div class="az-chevron">›</div></div><div class="az-body"><p>Priya is a fictional designer at Verdana Coffee Co. She picks Standard, for Relax mode. The work is not secret, so public images are acceptable. She confirms company revenue is under the $1 million limit.</p></div><div class="az-header" onclick="toggleAZ(this)"><div class="az-step">2</div><div class="az-title">Write the brief</div><div class="az-chevron">›</div></div><div class="az-body"><p>She writes three words for the brand: warm, honest, green. Then a list of shots: a bag, a cup, a shop corner.</p></div><div class="az-header" onclick="toggleAZ(this)"><div class="az-step">3</div><div class="az-title">Explore cheaply</div><div class="az-chevron">›</div></div><div class="az-body"><p>She starts in Draft to try many directions.</p><div class="prompt-box"><span class="subject">a kraft paper coffee bag among green leaves</span>, <span class="style">natural morning light</span> <span class="param">--ar 4:5 --draft</span></div></div><div class="az-header" onclick="toggleAZ(this)"><div class="az-step">4</div><div class="az-title">Lock a style</div><div class="az-chevron">›</div></div><div class="az-body"><p>She finds a look she likes and saves its style code.</p><div class="prompt-box"><span class="subject">a ceramic coffee cup on a sunlit windowsill</span> <span class="param">--sref [your saved code] --ar 4:5</span></div></div><div class="az-header" onclick="toggleAZ(this)"><div class="az-step">5</div><div class="az-title">Make the finals</div><div class="az-chevron">›</div></div><div class="az-body"><p>She renders the best ones in HD and turns off extra polish.</p><div class="prompt-box"><span class="subject">a small coffee shop corner with plants and a wooden counter</span>, <span class="style">editorial photograph, soft daylight</span> <span class="param">--ar 16:9 --raw --hd</span></div></div><div class="az-header" onclick="toggleAZ(this)"><div class="az-step">6</div><div class="az-title">Keep the bag consistent</div><div class="az-chevron">›</div></div><div class="az-body"><p>She gives the Edit Model her real bag design and asks to place it on a café table. She checks every letter on the label.</p></div><div class="az-header" onclick="toggleAZ(this)"><div class="az-step">7</div><div class="az-title">Upscale and finish</div><div class="az-chevron">›</div></div><div class="az-body"><p>She upscales three images to 4K. A designer adds the real logo and text in a layout tool.</p></div><div class="az-header" onclick="toggleAZ(this)"><div class="az-step">8</div><div class="az-title">Be open about it</div><div class="az-chevron">›</div></div><div class="az-body"><p>The team labels them as concept images. Before packaging goes to print, a real photo shoot replaces the hero shot.</p></div></div></div>
-<div id="tab-pricing" class="tab-content"><div class="container"><div class="section-label">Plans</div><h2>Pricing</h2><p>Prices in US dollars, December 2026. Paying yearly is 20% cheaper. There is no free plan for new users.</p><div class="pricing-grid"><div class="pricing-card"><div class="plan-name">Basic</div><div class="plan-price">$10<sub>/mo</sub></div><div class="plan-period">$96 yearly · 3.3 fast hours</div><ul class="plan-features"><li>No Relax mode</li><li>Images are public</li><li>Try it out</li></ul></div><div class="pricing-card featured"><div class="plan-name">Standard</div><div class="plan-price">$30<sub>/mo</sub></div><div class="plan-period">$288 yearly · 15 fast hours</div><ul class="plan-features"><li>Unlimited Relax images</li><li>Images are public</li><li>Good for regular use</li></ul></div><div class="pricing-card"><div class="plan-name">Pro</div><div class="plan-price">$60<sub>/mo</sub></div><div class="plan-period">$576 yearly · 30 fast hours</div><ul class="plan-features"><li>Stealth mode (private)</li><li>Relax also for SD video</li><li>Required for large companies</li></ul></div><div class="pricing-card highlight"><div class="plan-name">Mega</div><div class="plan-price">$120<sub>/mo</sub></div><div class="plan-period">$1,152 yearly · 60 fast hours</div><ul class="plan-features"><li>Stealth mode</li><li>Relax also for SD video</li><li>Heavy production</li></ul></div></div><h3>What a job costs</h3><div class="table-wrap"><table><thead><tr><th>Job (V9)</th><th>About</th></tr></thead><tbody><tr><td>Draft prompt</td><td>0.5 GPU minutes</td></tr><tr><td>SD prompt</td><td>1 minute</td></tr><tr><td>HD prompt</td><td>2 minutes</td></tr><tr><td>Thinking prompt</td><td>2.5 (SD) or 3.5 (HD) minutes</td></tr><tr><td>4K upscale</td><td>2.5 minutes</td></tr></tbody></table></div><div class="callout callout-gold"><div class="callout-icon">△</div><div class="callout-body"><p><strong>Two rules to know:</strong> Companies earning more than $1,000,000 a year must use Pro or Mega. Your images are public on Midjourney unless you use Stealth mode on Pro or Mega.</p></div></div><h3>Fast or Relax?</h3><div class="table-wrap"><table><thead><tr><th>Mode</th><th>How it works</th></tr></thead><tbody><tr><td>Fast</td><td>Starts quickly and uses your monthly hours.</td></tr><tr><td>Relax</td><td>Waits in a queue and uses no hours. Standard and up.</td></tr></tbody></table></div><p>A sensible habit: explore in Relax or Draft, and use Fast when someone is waiting.</p><p style="font-size:.8rem;opacity:.7;margin-top:28px">Checked December 2026 against docs.midjourney.com (Version, Parameter List, GPU Speed) and recent third-party summaries of the plan page. Confirm prices before you subscribe.</p></div></div>
+<!-- ═══════════════════════════════════════════
+     TAB: OVERVIEW
+═══════════════════════════════════════════ -->
+<div id="tab-overview" class="tab-content active">
+<div class="container">
 
+  <div class="section-label">What it is</div>
+  <h2>An AI that thinks in pictures</h2>
+  <p>Most AI tools deal in text — they answer questions, write emails, or summarize documents. Midjourney does something different: you give it a text description, and it produces a finished image.</p>
+  <p>It doesn't pull images from the internet or stitch stock photos together. It <strong>generates new pixels from scratch</strong> using a technique called diffusion — starting from random noise and gradually shaping it into whatever you described.</p>
+
+  <div class="callout">
+    <div class="callout-icon">◈</div>
+    <div class="callout-body">
+      <p><strong>The analogy:</strong> Imagine a very talented illustrator who has studied virtually every painting, photograph, and drawing ever made. You give them a brief — "a misty mountain at dawn in the style of Japanese woodblock prints" — and ten seconds later, they hand you four options. That's roughly what Midjourney does, except at scale and at speed.</p>
+    </div>
+  </div>
+
+  <h3>What it's good at</h3>
+  <div class="card-grid">
+    <div class="card">
+      <h3>Concept art & illustration</h3>
+      <p>Characters, environments, creatures, fantasy and sci-fi scenes. Midjourney produces work that takes human illustrators days in seconds.</p>
+    </div>
+    <div class="card">
+      <h3>Photography simulation</h3>
+      <p>Photorealistic portraits, product shots, architectural renders, landscapes. Useful when you need visuals but can't do a photoshoot.</p>
+    </div>
+    <div class="card">
+      <h3>Graphic design exploration</h3>
+      <p>Moodboards, branding concepts, texture generation, logo ideation. Best for early-stage exploration rather than final production.</p>
+    </div>
+    <div class="card">
+      <h3>Fine art styles</h3>
+      <p>Watercolour, oil painting, engraving, Art Nouveau, Bauhaus, and hundreds of other styles — sometimes with startling fidelity.</p>
+    </div>
+  </div>
+
+  <h3>What it's not good at</h3>
+  <p>Midjourney has real limitations you should know before using it.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Limitation</th>
+          <th>What actually happens</th>
+          <th>Workaround</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Accurate text in images</td>
+          <td>Letters get distorted or invented, especially in longer phrases</td>
+          <td>V9 is much better; still read every word and set logos in a design tool</td>
+        </tr>
+        <tr>
+          <td>Exact faces</td>
+          <td>Cannot reliably recreate a specific real person's face</td>
+          <td>Use the Edit Model with reference images for fictional characters</td>
+        </tr>
+        <tr>
+          <td>Precise object counts</td>
+          <td>"Three apples on a table" might produce two or five</td>
+          <td>Simpler compositions work better; iterate</td>
+        </tr>
+        <tr>
+          <td>Fine spatial control</td>
+          <td>Placing objects in exact positions is unreliable</td>
+          <td>Use the Select tool to edit a specific area after generating</td>
+        </tr>
+        <tr>
+          <td>Consistency across images</td>
+          <td>The same character looks different each generation by default</td>
+          <td>Use the Edit Model with up to four reference images</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>How diffusion works (simply)</h3>
+  <p>You don't need to understand this to use Midjourney, but it helps explain why the tool behaves the way it does.</p>
+  <p>During training, the model learned to <strong>un-noise</strong> images — starting from a completely scrambled picture and gradually restoring it. It learned this by looking at millions of image-text pairs, so it developed a deep association between words and visual patterns. When you give it a prompt, it starts from random noise and uses your text as a compass to guide the de-noising process toward something that matches your description.</p>
+  <p>This is why <strong>prompts act more like guidance than commands</strong>. The model has latitude. Two identical prompts rarely produce identical images.</p>
+
+  <div class="callout callout-gold">
+    <div class="callout-icon">△</div>
+    <div class="callout-body">
+      <p><strong>Copyright and ownership:</strong> Midjourney's Terms of Service give you usage rights to your images (subject to plan). Law on training data and ownership is still disputed, and film studios have sued Midjourney over their characters. Do not copy protected characters, do not claim images are hand-made, and check the current Terms before commercial use. See the Pricing tab.</p>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     TAB: GETTING STARTED
+═══════════════════════════════════════════ -->
+<div id="tab-start" class="tab-content">
+<div class="container">
+
+  <div class="section-label">Setup</div>
+  <h2>Getting your first image</h2>
+
+  <div class="sub-nav">
+    <button class="sub-tab active" onclick="switchSub('start', 'web')">Web Interface</button>
+    <button class="sub-tab" onclick="switchSub('start', 'discord')">Discord</button>
+    <button class="sub-tab" onclick="switchSub('start', 'first')">Your First Image</button>
+  </div>
+
+  <div id="start-web" class="sub-content active">
+    <h3>The web interface (midjourney.com)</h3>
+    <p>Midjourney's primary interface is now at <strong>midjourney.com</strong> — a web app that works in any browser. You no longer need to use Discord, though Discord still works.</p>
+
+    <ol class="step-list">
+      <li>
+        <div class="step-body">
+          <strong>Go to midjourney.com and sign in</strong>
+          You'll sign in via Google or Discord account. No free tier exists — you'll need to choose a plan immediately. The Basic plan at $10/month is sufficient to start.
+        </div>
+      </li>
+      <li>
+        <div class="step-body">
+          <strong>Find the prompt bar</strong>
+          At the bottom of the interface is a text input. This is where you type your descriptions. Hit Enter or click the generate button. You can watch the images form in a live preview.
+        </div>
+      </li>
+      <li>
+        <div class="step-body">
+          <strong>Understand the image grid</strong>
+          Each generation gives several options, usually four. Open one to upscale it (up to 4K), make variations of it, or edit it.
+</li>
+      <li>
+        <div class="step-body">
+          <strong>The sidebar settings panel</strong>
+          Open the image settings to choose defaults: shape, model version, resolution and stylize level. These apply to all your prompts unless you override them with parameters in the prompt itself.
+        </div>
+      </li>
+    </ol>
+
+    <div class="callout">
+      <div class="callout-icon">◈</div>
+      <div class="callout-body">
+        <p><strong>Web vs Discord:</strong> The web interface has a cleaner UI, sidebar settings, and a personal gallery. Discord has a community feed and more raw access. Both produce the same quality images. If you're new, use the web interface.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="start-discord" class="sub-content">
+    <h3>Using Midjourney via Discord</h3>
+    <p>The original way to use Midjourney is inside the Discord chat app, with the <strong>/imagine</strong> command. It still works, but some newer features are only on the website.</p>
+
+    <div class="code-block">
+      <div class="code-label">Discord prompt command</div>
+      <pre>/imagine prompt: <span class="str">a lone lighthouse at dusk, oil painting style, warm golden light</span></pre>
+    </div>
+
+    <h4>Key Discord commands</h4>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Command</th><th>What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>/imagine</td><td>Generate images from a prompt</td></tr>
+          <tr><td>/settings</td><td>Open your personal settings panel</td></tr>
+          <tr><td>/info</td><td>See your plan, GPU time remaining and job count</td></tr>
+          <tr><td>/prefer option set</td><td>Save a shortcut with preset parameters (e.g. --v 9 --ar 16:9)</td></tr>
+          <tr><td>/blend</td><td>Merge two images visually without a text prompt</td></tr>
+          <tr><td>/describe</td><td>Upload an image and get prompt suggestions that describe it</td></tr>
+          <tr><td>/shorten</td><td>Paste a long prompt and get suggestions for trimming it to the most impactful words</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>On Discord, your generations appear in the public channel feed (unless you use Stealth Mode, which requires a Pro or Mega plan). For private work, the web interface is preferable.</p>
+  </div>
+
+  <div id="start-first" class="sub-content">
+    <h3>Your first image, step by step</h3>
+    <p>Let's generate something deliberately. This teaches the muscle memory before you worry about advanced parameters.</p>
+
+    <div class="prompt-label">Start here — simple, descriptive</div>
+    <div class="prompt-box">
+      <span class="subject">a ceramic mug of coffee on a wooden table</span>, <span class="style">morning light, soft shadows, food photography</span>
+    </div>
+
+    <p>After generating, look at the options. Ask yourself: <em>which one is closest to what I wanted?</em> Vary it to get more near that direction, or upscale it for a larger file.</p>
+
+    <h4>The iteration loop</h4>
+    <p>Midjourney is designed to be used iteratively. Your first prompt is a rough draft, not a final request. The workflow is:</p>
+
+    <ol>
+      <li><strong>Generate</strong> — write a basic prompt and see four results</li>
+      <li><strong>Pick a direction</strong> — use Vary to push further, or Upscale if one is right</li>
+      <li><strong>Refine the prompt</strong> — add parameters or more descriptive language</li>
+      <li><strong>Repeat</strong> until you have what you need</li>
+    </ol>
+
+    <div class="callout callout-gold">
+      <div class="callout-icon">△</div>
+      <div class="callout-body">
+        <p><strong>GPU hours vs. Fast mode:</strong> Every generation costs time on Midjourney's graphics chips (GPUs). Fast mode uses your plan's included hours. On Standard plans and above you can switch to Relax mode, which waits in a queue but uses no hours. Relax is not on the Basic plan.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     TAB: PROMPTING
+═══════════════════════════════════════════ -->
+<div id="tab-prompting" class="tab-content">
+<div class="container">
+
+  <div class="section-label">Craft</div>
+  <h2>Writing prompts that work</h2>
+
+  <div class="sub-nav">
+    <button class="sub-tab active" onclick="switchSub('prompting', 'basics')">Basics</button>
+    <button class="sub-tab" onclick="switchSub('prompting', 'structure')">Prompt Structure</button>
+    <button class="sub-tab" onclick="switchSub('prompting', 'advanced')">Advanced Techniques</button>
+  </div>
+
+  <div id="prompting-basics" class="sub-content active">
+    <h3>What Midjourney actually reads</h3>
+    <p>Midjourney doesn't parse your prompt like a sentence. It extracts <strong>concepts and associations</strong>. Short, concrete nouns and strong adjectives carry more weight than complex sentences.</p>
+
+    <div class="card-grid">
+      <div class="card card-coral">
+        <h3>Works well</h3>
+        <ul>
+          <li>Concrete subjects: <em>woman, forest, clock tower</em></li>
+          <li>Strong adjectives: <em>weathered, luminous, crumbling</em></li>
+          <li>Named styles: <em>Art Nouveau, brutalist, ukiyo-e</em></li>
+          <li>Lighting descriptions: <em>golden hour, rim lighting, overcast</em></li>
+          <li>Named artists (for style reference): <em>in the style of Monet</em></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Works less well</h3>
+        <ul>
+          <li>Negation in text: <em>"don't include any cars"</em> — use <span class="param-tag">--no cars</span> instead</li>
+          <li>Complex sentences with clauses: keep it lean</li>
+          <li>Relative concepts: <em>"slightly bigger than the other one"</em></li>
+          <li>Long text passages to render in the image</li>
+          <li>Counting: <em>"exactly seven birds"</em></li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>The four elements of a strong prompt</h3>
+    <p>Most effective prompts touch on some combination of these four areas — you don't need all four, but knowing them helps:</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Element</th><th>Examples</th><th>Why it helps</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Subject</td>
+            <td>a woman in a red coat, a ruined castle, a close-up of a circuit board</td>
+            <td>Tells the model what the image is of</td>
+          </tr>
+          <tr>
+            <td>Medium / Style</td>
+            <td>oil painting, pencil sketch, editorial photograph, 3D render</td>
+            <td>Sets the visual language</td>
+          </tr>
+          <tr>
+            <td>Mood / Atmosphere</td>
+            <td>eerie and desolate, warm and nostalgic, clinical and precise</td>
+            <td>Shapes emotional tone and colour palette</td>
+          </tr>
+          <tr>
+            <td>Lighting</td>
+            <td>golden hour sunlight, soft diffused studio light, dramatic chiaroscuro</td>
+            <td>Arguably the most powerful single element for photorealism</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <div class="callout-icon">◈</div>
+      <div class="callout-body">
+        <p><strong>Newer models are more literal:</strong> Older models (V5, V6) took creative liberties. V7 and later follow your description more closely. V9 also accepts prompts up to four times longer than V8.2. That helps a clear vision, but every line should add something.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="prompting-structure" class="sub-content">
+    <h3>Anatomy of a prompt</h3>
+    <p>A full Midjourney prompt has this structure — from left to right, most important to least important in how the model weighs them:</p>
+
+    <div class="prompt-label">Full prompt anatomy</div>
+    <div class="prompt-box">
+      <span class="subject">[image URL(s)]</span>  <span class="subject">[main subject & scene]</span>, <span class="style">[style / medium / artist reference]</span>, <span class="style">[mood / lighting / atmosphere]</span>  <span class="param">--param value --param value</span>
+    </div>
+
+    <p>The image URLs come first if you're using an Image Prompt. Everything before the parameters is the text prompt. Parameters always go at the end.</p>
+
+    <h4>Prompt weighting</h4>
+    <p>Older models let you weight ideas with :: notation. <strong>V9 does not support it.</strong> To use these examples, choose an older version that still does, such as V6.1. In V9, describe what matters most first, in plain words.</p>
+
+    <div class="code-block">
+      <div class="code-label">Prompt weighting examples</div>
+      <pre><span class="cm">-- Default: both concepts treated equally</span>
+<span class="str">hot air balloon over mountains</span>
+
+<span class="cm">-- Emphasise "mountains" heavily</span>
+<span class="str">hot air balloon</span><span class="kw">::1</span> <span class="str">mountains</span><span class="kw">::3</span>
+
+<span class="cm">-- Blend two concepts (art nouveau + cyberpunk)</span>
+<span class="str">art nouveau</span><span class="kw">::2</span> <span class="str">cyberpunk cityscape</span><span class="kw">::1</span>
+
+<span class="cm">-- Negative weight: subtract a concept</span>
+<span class="str">forest painting</span><span class="kw">::1</span> <span class="str">winter</span><span class="kw">::-0.5</span></pre>
+    </div>
+
+    <div class="callout callout-gold">
+      <div class="callout-icon">△</div>
+      <div class="callout-body">
+        <p><strong>Weighting tip (older versions only):</strong> Weights above 2 or below -1 tend to give distorted results. For leaving things out, --no is usually more reliable.</p>
+      </div>
+    </div>
+
+    <h4>Multi-prompts</h4>
+    <p>On those older versions, <code>::</code> with no number also splits a prompt into separate ideas, so they do not blend by accident:</p>
+
+    <div class="code-block">
+      <div class="code-label">Multi-prompt</div>
+      <pre><span class="cm">-- Without multi-prompt: might generate a "red-hot" dog</span>
+<span class="str">a hot dog with red sauce</span>
+
+<span class="cm">-- With multi-prompt: treats "hot dog" and "red sauce" as separate ideas</span>
+<span class="str">a hot dog</span><span class="kw">::</span> <span class="str">red sauce</span><span class="kw">::</span></pre>
+    </div>
+  </div>
+
+  <div id="prompting-advanced" class="sub-content">
+    <h3>Advanced prompting techniques</h3>
+
+    <h4>Permutation prompts</h4>
+    <p>Generate multiple variations of a prompt in one shot by wrapping options in curly braces. Each permutation becomes a separate job:</p>
+
+    <div class="code-block">
+      <div class="code-label">Permutation prompt</div>
+      <pre><span class="cm">-- Generates 3 separate jobs</span>
+<span class="str">a cafe in {Paris, Tokyo, Lagos}</span>, <span class="style">watercolour illustration</span>
+
+<span class="cm">-- Generates 4 jobs — every combination</span>
+<span class="str">a {mountain, forest} at {dawn, dusk}</span></pre>
+    </div>
+
+    <p>Permutations use GPU time for every variation, so use them when you really need to compare. They may be limited to Fast mode. If your version rejects the braces, send the prompts one by one.</p>
+
+    <h4>Describe command as a learning tool</h4>
+    <p>Upload an image with <strong>Describe</strong> (on the website, or /describe on Discord) and Midjourney suggests prompts for it. It is a good way to learn vocabulary: take images you love and see what words the model uses.</p>
+
+    <h4>Style codes (was: Style Tuner)</h4>
+    <p>The old Style Tuner is not part of current versions. You can still keep a consistent look with a <strong>style code</strong>: try <code>--sref random</code>, and when you like a result, reuse the code it shows.</p>
+
+    <div class="code-block">
+      <div class="code-label">Using a saved style code</div>
+      <pre><span class="str">minimalist poster design for a jazz club</span> <span class="param">--sref</span> <span class="val">xxxxxxxx</span>
+<span class="cm">-- Replace xxxxxxxx with your actual style code</span></pre>
+    </div>
+
+    <h4>Personalization (--p)</h4>
+    <p>The <span class="param-tag">--p</span> parameter applies your taste, learned from images you rate or pick, and from mood boards. In V8 and V9 there is no single global profile: you choose or create a profile for the version you use.</p>
+
+    <h4>Select (was: Vary Region) — targeted editing</h4>
+    <p>Open an image and use <strong>Select</strong> to mark one area, then describe what should be there. This fixes one element without redoing the whole image: a background, a hand, an object. In V9 the edit runs on the V8.2 Edit Model, so the result is a V8.2 image.</p>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     TAB: PARAMETERS
+═══════════════════════════════════════════ -->
+<div id="tab-parameters" class="tab-content">
+<div class="container">
+
+  <div class="section-label">Controls</div>
+  <h2>Parameters reference</h2>
+  <p>Parameters go at the end of your prompt and control how Midjourney generates the image. They don't describe content — they dial in technical and stylistic properties.</p>
+
+  <div class="sub-nav">
+    <button class="sub-tab active" onclick="switchSub('params', 'composition')">Composition</button>
+    <button class="sub-tab" onclick="switchSub('params', 'style')">Style &amp; Variety</button>
+    <button class="sub-tab" onclick="switchSub('params', 'reference')">Reference</button>
+    <button class="sub-tab" onclick="switchSub('params', 'quality')">Quality &amp; Speed</button>
+  </div>
+
+  <div id="params-composition" class="sub-content active">
+    <h3>Aspect ratio — <span class="param-tag">--ar</span></h3>
+    <p>Sets the width-to-height ratio of your image. This is one of the first parameters you should get comfortable with — the default square format is rarely what you want.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Value</th><th>Shape</th><th>Best for</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>--ar 1:1</td><td>Square</td><td>Social media profile images, general use</td></tr>
+          <tr><td>--ar 16:9</td><td>Wide landscape</td><td>Desktop wallpapers, video thumbnails, cinematic</td></tr>
+          <tr><td>--ar 9:16</td><td>Tall portrait</td><td>Phone wallpapers, Instagram Stories, posters</td></tr>
+          <tr><td>--ar 4:3</td><td>Classic landscape</td><td>Traditional photography, presentations</td></tr>
+          <tr><td>--ar 2:3</td><td>Portrait</td><td>Book covers, vertical posters, cards</td></tr>
+          <tr><td>--ar 3:2</td><td>Landscape</td><td>Prints, DSLR-style photography</td></tr>
+          <tr><td>--ar 21:9</td><td>Ultra-wide</td><td>Cinematic shots, website headers</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="code-block">
+      <div class="code-label">Example</div>
+      <pre><span class="str">aerial view of a fishing village at sunrise</span> <span class="param">--ar</span> <span class="val">21:9</span></pre>
+    </div>
+
+    <h3>Tile — <span class="param-tag">--tile</span></h3>
+    <p>Generates a seamlessly tiling image (V9 also has <code>--tile x</code> and <code>--tile y</code> for one direction). The edges align so you can repeat it side by side. Useful for textures, fabric patterns, wallpaper backgrounds, and surface materials.</p>
+
+    <div class="code-block">
+      <div class="code-label">Tile example</div>
+      <pre><span class="str">hand-painted botanical leaf pattern, watercolour</span> <span class="param">--tile</span></pre>
+    </div>
+  </div>
+
+  <div id="params-style" class="sub-content">
+    <h3>Stylize — <span class="param-tag">--stylize</span> or <span class="param-tag">--s</span></h3>
+    <p>Controls how strongly Midjourney applies its own artistic interpretation on top of your prompt. Think of it as a dial between "follow my prompt precisely" and "be creatively opinionated."</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Value</th><th>Behaviour</th><th>When to use</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>--s 0–50</td><td>Closely follows your prompt, less artistic flourish</td><td>Technical images, factual illustrations, product photography</td></tr>
+          <tr><td>--s 100</td><td>Default — balanced</td><td>Most use cases</td></tr>
+          <tr><td>--s 250–500</td><td>More opinionated, richer composition and colour</td><td>When you want dramatic results</td></tr>
+          <tr><td>--s 750–1000</td><td>Very artistic, may stray from your prompt</td><td>Abstract exploration, unpredictable creativity</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Chaos — <span class="param-tag">--chaos</span> or <span class="param-tag">--c</span></h3>
+    <p>Controls how different the four grid images are from each other. At 0, all four options look similar. At 100, they're wildly varied. Useful when you're still exploring and want maximum range of results.</p>
+
+    <div class="code-block">
+      <div class="code-label">Chaos examples</div>
+      <pre><span class="str">portrait of a botanist</span> <span class="param">--c</span> <span class="val">0</span>   <span class="cm">-- 4 consistent results</span>
+<span class="str">portrait of a botanist</span> <span class="param">--c</span> <span class="val">80</span>  <span class="cm">-- 4 very different results</span></pre>
+    </div>
+
+    <h3>Weird — <span class="param-tag">--weird</span> or <span class="param-tag">--w</span></h3>
+    <p>Pushes the image toward unconventional, experimental, or surreal aesthetics. Range: 0–3000. Values above 1000 start producing genuinely strange results. Useful for creative exploration when you want something unexpected, not for precise outputs.</p>
+
+    <h3>Negative prompt — <span class="param-tag">--no</span></h3>
+    <p>The most reliable way to exclude something from your image. List elements you don't want, comma-separated:</p>
+
+    <div class="code-block">
+      <div class="code-label">Exclusion example</div>
+      <pre><span class="str">a cosy living room interior</span> <span class="param">--no</span> <span class="val">windows, television, people, clutter</span></pre>
+    </div>
+
+    <p><strong>Important:</strong> Don't write what you don't want in the main prompt. Writing "a forest without snow" makes Midjourney think about both forests and snow. Use <span class="param-tag">--no snow</span> instead.</p>
+  </div>
+
+  <div id="params-reference" class="sub-content">
+    <h3>Image prompt with weight — <span class="param-tag">--iw</span></h3>
+    <p>When you include an image URL in your prompt, it acts as visual inspiration. <span class="param-tag">--iw</span> controls how much influence that image has over the result, from 0.5 (small influence) to 3 (dominant influence). Default is 1.</p>
+
+    <div class="code-block">
+      <div class="code-label">Image prompt with weight</div>
+      <pre><span class="str">https://example.com/myimage.jpg</span> <span class="str">a lighthouse at night</span> <span class="param">--iw</span> <span class="val">1.5</span></pre>
+    </div>
+
+    <h3>Style Reference — <span class="param-tag">--sref</span> <span class="badge badge-v7">V7+</span></h3>
+    <p>Upload or link a reference image to extract its <em>aesthetic style</em> — colours, textures, visual language — without copying its content. Great for maintaining a consistent look across a series of images.</p>
+
+    <div class="code-block">
+      <div class="code-label">Style reference</div>
+      <pre><span class="str">a street food market</span> <span class="param">--sref</span> <span class="val">https://example.com/style.jpg</span>
+<span class="cm">-- or use a random style code</span>
+<span class="str">a street food market</span> <span class="param">--sref</span> <span class="val">random</span>
+
+<span class="cm">-- Control style reference strength (0–1000, default 100)</span>
+<span class="str">a street food market</span> <span class="param">--sref</span> <span class="val">url</span> <span class="param">--sv</span> <span class="val">200</span></pre>
+    </div>
+
+    <h3>Character Reference — <span class="param-tag">--cref</span> (V6 only)</h3>
+    <p>Works only with V6-era models. You give an image of a character and Midjourney tries to match the face and look. On V9, use the Edit Model instead (below).</p>
+
+    <div class="code-block">
+      <div class="code-label">Character reference</div>
+      <pre><span class="str">a woman standing in a rainy Tokyo street</span> <span class="param">--cref</span> <span class="val">https://example.com/character.jpg</span>
+<span class="cm">-- Control character reference strength (0–100, default 100)</span>
+<span class="str">the same woman, now in a bookshop</span> <span class="param">--cref</span> <span class="val">url</span> <span class="param">--cw</span> <span class="val">50</span></pre>
+    </div>
+
+    <h3>Edit Model (replaces <span class="param-tag">--oref</span>)</h3>
+    <p>On V8 and V9, the <strong>Edit Model</strong> does this job. Upload up to four reference images and describe the change or new scene in words. It works for characters, objects, animals and vehicles. The old --oref and --ow settings belong to V7.</p>
+
+    <div class="code-block">
+      <div class="code-label">Omni reference — object consistency</div>
+      <pre><span class="cm">-- Add your mug photo as a reference in the Edit Model, then type:</span>
+<span class="str">put this ceramic mug on a sun-drenched windowsill</span>
+
+<span class="str">show this mug from above on white marble</span></pre>
+    </div>
+
+    <div class="callout callout-gold">
+      <div class="callout-icon">△</div>
+      <div class="callout-body">
+        <p><strong>For video:</strong> make the final still first, then animate that picture.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="params-quality" class="sub-content">
+    <h3>Quality — <span class="param-tag">--quality</span> or <span class="param-tag">--q</span> (older versions only)</h3>
+    <p>Older versions use --q to spend more or less GPU time. <strong>V9 does not support it.</strong> In V9, choose Draft, SD or HD instead. The table applies to older versions, and the allowed values differ between them.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Value</th><th>Speed</th><th>GPU cost</th><th>Best for</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>--q .25</td><td>Fast</td><td>0.25x</td><td>Quick exploration, sketch-level results</td></tr>
+          <tr><td>--q .5</td><td>Moderate</td><td>0.5x</td><td>Faster iterations with decent quality</td></tr>
+          <tr><td>--q 1</td><td>Normal</td><td>1x (default)</td><td>Most use cases</td></tr>
+          <tr><td>--q 2</td><td>Slow</td><td>2x</td><td>Final assets, detailed illustrations</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Draft Mode</h3>
+    <p>Draft Mode arrived in V7 and is also in V9. It makes rough versions quickly and costs about half a GPU minute per prompt, half of SD. Use it to try many ideas before committing.</p>
+
+    <div class="code-block">
+      <div class="code-label">Draft mode</div>
+      <pre><span class="str">brand identity concepts for a sustainable fashion label</span> <span class="param">--draft</span></pre>
+    </div>
+
+    <h3>HD, SD and Thinking</h3>
+    <p>V9 makes <strong>SD</strong> images by default. Add <code>--hd</code> for higher resolution (about 2 GPU minutes instead of 1). Add <code>--thinking</code> for tricky requests with a lot of text or layout; it costs about 2.5 minutes in SD and 3.5 in HD. There is also a 4K upscaler.</p>
+
+    <div class="code-block">
+      <div class="code-label">HD generation</div>
+      <pre><span class="str">detailed architectural interior, grand library</span> <span class="param">--hd</span> <span class="param">--ar</span> <span class="val">4:3</span></pre>
+    </div>
+
+    <h3>Version — <span class="param-tag">--v</span></h3>
+    <p>Specifies which model version to use. The default is V9 since 9 December 2026. You may want an earlier version for a particular look or feature.</p>
+
+    <div class="code-block">
+      <div class="code-label">Specifying a model version</div>
+      <pre>ethereal landscape illustration --v 6.1  <span class="c-comment">-- V6 look</span>
+ethereal landscape illustration --v 8.2  <span class="c-comment">-- previous default</span>
+ethereal landscape illustration          <span class="c-comment">-- defaults to V9</span></pre>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     TAB: MODELS
+═══════════════════════════════════════════ -->
+<div id="tab-models" class="tab-content">
+<div class="container">
+
+  <div class="section-label">Version history</div>
+  <h2>Models and their differences</h2>
+  <p>Midjourney has released several major model versions, each with a distinct aesthetic and capability set. Understanding the differences helps you choose the right one for a given job.</p>
+
+  <div class="model-grid">
+    <div class="model-card">
+      <div class="model-version">V6.1</div>
+      <div class="model-date">Mid 2024</div>
+      <p class="model-desc">Final refinement of the V6 architecture. Strong at painterly, stylised, and fantastical imagery. Very responsive to artistic style references. Still popular for illustration work.</p>
+    </div>
+    <div class="model-card">
+      <div class="model-version">V7</div>
+      <div class="model-date">April 2025</div>
+      <p class="model-desc">Rebuilt architecture. More literal prompt following. Better hands, text rendering, and object coherence. Introduced Draft Mode and Omni Reference. Default from June 2025.</p>
+    </div>
+    <div class="model-card">
+      <div class="model-version">V8</div>
+      <div class="model-date">March 2026</div>
+      <p class="model-desc">Much faster than V7. Dramatically improved text rendering.  Better multi-subject prompt handling.</p>
+    </div>
+    <div class="model-card ">
+<div class="model-version">V8.1</div>
+<div class="model-date">April 2026</div>
+<p class="model-desc">Faster than earlier V8. Native 2K generation with --hd. Keeps V7 styles and mood boards.</p>
+</div>
+<div class="model-card ">
+<div class="model-version">V8.2</div>
+<div class="model-date">July 2026</div>
+<p class="model-desc">Default from 24 July to 8 December 2026. Brought the new Edit Model, which V9 edits still use.</p>
+</div>
+<div class="model-card ">
+<div class="model-version">V9 <span class="badge badge-new">Current</span></div>
+<div class="model-date">December 2026</div>
+<p class="model-desc">Default since 9 December 2026. Longer prompts, much better text, Thinking mode, live preview and a 4K upscaler. No Omni Reference, --q or multi-prompts.</p>
+</div>
+
+</div>
+
+  <h3>When to use each version</h3>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Use case</th>
+          <th>Recommended</th>
+          <th>Reason</th>
+        </tr>
+      </thead>
+      <tbody><tr><td>Painterly / fantastical art</td><td>V6.1 or V7</td><td>A more expressive, less literal style</td></tr>
+<tr><td>Photorealism &amp; product shots</td><td>V9</td><td>Best coherence and prompt following; add --raw</td></tr>
+<tr><td>Text in images (signs, labels)</td><td>V9, with --thinking</td><td>Much better text; still proofread</td></tr>
+<tr><td>Rapid concept exploration</td><td>V9 with --draft</td><td>Quick and about half the GPU cost of SD</td></tr>
+<tr><td>Character consistency</td><td>Edit Model (V8.2 / V9)</td><td>Up to four reference images</td></tr>
+<tr><td>Anime and manga</td><td>Niji</td><td>A separate anime model</td></tr>
+<tr><td>Video</td><td>Animate a still image</td><td>Works from a picture, not from text alone</td></tr>
+<tr><td>High-resolution final assets</td><td>V9 with --hd, then 4K upscale</td><td>More detail for large use</td></tr>
+</tbody>
+    </table>
+  </div>
+
+  <div class="divider"></div>
+
+  <h3>Video: animating a still image</h3>
+  <p>Midjourney video starts from a picture, one you made or one you upload. Press <strong>Animate</strong>.</p>
+
+  <ul>
+    <li><strong>Length:</strong> 5 seconds to start. Each extend adds about 4, up to 21 seconds.</li>
+    <li><strong>Motion and size:</strong> low motion (calm, default) or high. SD 480p, or HD 720p from the Standard plan up.</li>
+  </ul>
+
+  <p>There is no sound. <code>--loop</code> returns to the first frame and <code>--end</code> sets a last picture. One job of 4 clips costs about 8 GPU minutes in SD and 26 in HD. It works best for gentle movement: smoke, water, fabric, camera drift.</p>
+
+  <div class="callout">
+    <div class="callout-icon">◈</div>
+    <div class="callout-body">
+      <p><strong>Consistent characters in video:</strong> make the reference still first (with the Edit Model), then animate it.</p>
+    </div>
+  </div>
+
+  <h3>The Niji model</h3>
+  <p>Separate from the main models, Midjourney offers <strong>Niji</strong>, tuned for anime and manga, made with Spellbrush. <strong>Niji 8</strong> arrived in November 2026; add --niji 8. It suits characters, expressive faces and clean line art. It is not part of V9.</p>
+
+  <div class="code-block">
+    <div class="code-label">Niji model</div>
+    <pre><span class="str">a young sorceress in a library, surrounded by floating books</span> <span class="param">--niji</span> <span class="val">8</span></pre>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     TAB: USE CASES
+═══════════════════════════════════════════ -->
+<div id="tab-uses" class="tab-content">
+<div class="container">
+
+  <div class="section-label">Applications</div>
+  <h2>What people actually use it for</h2>
+
+  <div class="sub-nav">
+    <button class="sub-tab active" onclick="switchSub('uses', 'design')">Design &amp; Brand</button>
+    <button class="sub-tab" onclick="switchSub('uses', 'photography')">Photography</button>
+    <button class="sub-tab" onclick="switchSub('uses', 'content')">Content &amp; Writing</button>
+    <button class="sub-tab" onclick="switchSub('uses', 'limits')">Where it fails</button>
+  </div>
+
+  <div id="uses-design" class="sub-content active">
+    <h3>Graphic design and branding</h3>
+    <p>Midjourney is most useful in the <strong>early stages</strong> of a design process, not the final production stages. It excels at generating visual directions quickly — showing a client three different aesthetic approaches in ten minutes rather than three days.</p>
+
+    <h4>Moodboards</h4>
+    <p>Instead of spending hours searching stock libraries, generate a moodboard of custom imagery that matches a brand's exact aesthetic. Use <span class="param-tag">--sref</span> across a set of prompts to maintain a consistent visual language throughout.</p>
+
+    <div class="prompt-label">Moodboard prompt</div>
+    <div class="prompt-box">
+      <span class="subject">wellness brand photography</span>, <span class="style">soft morning light, natural textures, linen and ceramic</span>, <span class="style">editorial photography style</span> <span class="param">--ar 3:2 --sref [your_style_code]</span>
+    </div>
+
+    <h4>Logo ideation</h4>
+    <p>Midjourney isn't great at producing usable vector logos directly, but it's excellent for generating rough visual concepts. You get 50 ideas in the time it would take to sketch five, then take the direction that works to a designer or vector tool. Newer versions handle logos better, but still expect imprecise shapes and non-editable raster output.</p>
+
+    <h4>Texture and pattern generation</h4>
+    <p>With <span class="param-tag">--tile</span>, Midjourney generates seamlessly repeating textures. These are immediately usable in design tools for backgrounds, fabric prints, surface materials, and environmental assets.</p>
+
+    <div class="callout">
+      <div class="callout-icon">◈</div>
+      <div class="callout-body">
+        <p><strong>Output format note:</strong> Midjourney produces raster images (PNG/JPG), not vectors. For production use in print or scalable design work, you'll need to either vectorise the output (Adobe Illustrator, Inkscape) or use the image as a reference rather than a final asset.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="uses-photography" class="sub-content">
+    <h3>Replacing or supplementing photography</h3>
+    <p>Some visual needs are expensive or logistically impossible to photograph. Midjourney makes a compelling case in several categories.</p>
+
+    <h4>Product visualisation</h4>
+    <p>For products that don't exist yet, or for generating marketing imagery before a production run, Midjourney can produce high-quality product shots. It's most reliable for objects with clear geometric shapes (bottles, packaging, electronics). Complex transparent objects or highly reflective materials are harder.</p>
+
+    <div class="prompt-label">Product shot prompt</div>
+    <div class="prompt-box">
+      <span class="subject">skincare serum bottle, amber glass</span>, <span class="style">studio photography, clean white background, soft diffused lighting, shadows below</span>, <span class="style">commercial product photography</span> <span class="param">--ar 4:5 --hd</span>
+    </div>
+
+    <h4>Architectural visualisation</h4>
+    <p>Generating renders of spaces that don't exist yet — or can't be accessed. Interior design concepts, exterior facades, urban planning visuals, restaurant and retail concepts. More cost-effective for early-stage ideation than full 3D rendering.</p>
+
+    <h4>Travel and location imagery</h4>
+    <p>For content that needs a sense of place without a photoshoot, Midjourney is effective at generating location imagery. Keep in mind that real-world accuracy (specific landmarks, recognisable geography) is unreliable — you get the mood and aesthetic, not a factual record.</p>
+  </div>
+
+  <div id="uses-content" class="sub-content">
+    <h3>Content creation and publishing</h3>
+
+    <h4>Blog and article headers</h4>
+    <p>Custom illustrations or abstract imagery that communicates the theme of a piece. Faster and cheaper than commissioning custom illustration, and avoids the overused-stock-photo problem. Use a consistent style across a content series with <span class="param-tag">--sref</span> for brand cohesion.</p>
+
+    <h4>Social media content</h4>
+    <p>Generate on-brand imagery at scale. The main risks are over-generic aesthetics and the occasional artefact that reveals AI generation to careful eyes (odd hands, merged objects). Higher stylize values and non-photorealistic styles are less likely to raise questions than attempted photorealism.</p>
+
+    <h4>Children's book and editorial illustration</h4>
+    <p>For writers, Midjourney is a way to visualise characters and scenes during development without waiting for a commissioned illustrator. Some authors use it to produce complete picture book illustrations — the legal and ethical landscape here is still contested.</p>
+
+    <h4>Game and narrative concept art</h4>
+    <p>Characters, environments, creatures, items, UI elements. Many indie game developers and writers use Midjourney for rapid worldbuilding visuals, then commission professional illustrators for final production assets using Midjourney outputs as detailed references.</p>
+  </div>
+
+  <div id="uses-limits" class="sub-content">
+    <h3>Where Midjourney genuinely struggles</h3>
+    <p>Understanding real limitations helps you plan around them rather than being surprised mid-project.</p>
+
+    <div class="card card-coral">
+      <h3>Real people and likenesses</h3>
+      <p>Midjourney has restrictions on generating images of real, named public figures. The model can't reliably reproduce a specific person's likeness anyway — but if you try, you'll get inconsistent results and may trigger safety filters. For fictional characters, use the Edit Model with your own reference images.</p>
+    </div>
+
+    <div class="card">
+      <h3>Infographics and data visualisation</h3>
+      <p>Midjourney cannot generate accurate charts, graphs, or diagrams. It will produce something that looks like an infographic, with plausible-looking numbers and labels that are actually invented and wrong. Never use it for any data-driven graphic that needs to be factually accurate.</p>
+    </div>
+
+    <div class="card">
+      <h3>Specific brand elements</h3>
+      <p>If your brief requires a specific existing logo, typeface, or branded element, Midjourney will approximate and distort it. Anything requiring exact reproduction of a real-world brand asset needs to be sourced properly — not generated.</p>
+    </div>
+
+    <div class="card">
+      <h3>Production-ready typography</h3>
+      <p>V9 renders text much better than older versions, but for precise typography (a headline, a UI mockup, a book title) check every letter, or add the text in a design tool.</p>
+    </div>
+
+    <div class="callout callout-gold">
+      <div class="callout-icon">△</div>
+      <div class="callout-body">
+        <p><strong>AI detection:</strong> AI image detectors are becoming more common. If you're submitting work to publications, competitions, or clients with explicit AI-free policies, know that Midjourney images can often be identified — and misrepresenting them as human-made work violates most professional ethics codes and increasingly, legal standards.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     TAB: A–Z PROJECT
+═══════════════════════════════════════════ -->
+<div id="tab-az" class="tab-content">
+<div class="container">
+
+  <div class="section-label">End-to-end walkthrough</div>
+  <h2>Project: Verdana Coffee Co.</h2>
+  <p>We're going to build a complete visual identity for a fictional specialty coffee roaster. The client is <strong>Verdana Coffee Co.</strong> — based in Lisbon, focused on single-origin African beans, with a warm, earthy, slightly editorial brand aesthetic. Our fictional designer is Priya.</p>
+  <p>This walkthrough covers everything from first login to final deliverables, using real prompts at every step.</p>
+
+  <!-- STEP 1 -->
+  <div class="az-header" onclick="toggleAZ(this)">
+    <div class="az-step">1</div>
+    <div class="az-title">Sign up and choose a plan</div>
+    <div class="az-chevron">›</div>
+  </div>
+  <div class="az-body">
+    <p>Priya goes to <strong>midjourney.com</strong> and signs in with her Google account. There's no free trial, so she selects the <strong>Standard plan at $30/month</strong>. Her reasoning: she needs Relax mode for the volume of exploratory iterations she'll do, and she doesn't need Stealth mode since this project is for internal development only.</p>
+    <p>She sets her default settings in the sidebar: <strong>model V9, aspect ratio 16:9, stylize 150</strong>. These are her starting defaults — she'll override per-prompt as needed.</p>
+    <div class="callout">
+      <div class="callout-icon">◈</div>
+      <div class="callout-body"><p>The Basic plan ($10) would work here, but the lack of Relax mode means you're rationing generations. For a real branding project with dozens of iterations, Standard's unlimited Relax mode pays for itself quickly.</p></div>
+    </div>
+  </div>
+
+  <!-- STEP 2 -->
+  <div class="az-header" onclick="toggleAZ(this)">
+    <div class="az-step">2</div>
+    <div class="az-title">Explore the brand aesthetic</div>
+    <div class="az-chevron">›</div>
+  </div>
+  <div class="az-body">
+    <p>Before designing anything, Priya needs to understand what "warm, earthy, editorial" looks like visually. She runs a series of high-chaos prompts to see a wide range of possibilities.</p>
+
+    <div class="prompt-label">Exploration prompt #1 — broad, high chaos</div>
+    <div class="prompt-box">
+      <span class="subject">specialty coffee brand photography</span>, <span class="style">warm terracotta and ochre palette, African textile patterns, editorial style, natural materials</span> <span class="param">--ar 16:9 --c 70 --stylize 200</span>
+    </div>
+
+    <div class="prompt-label">Exploration prompt #2 — more specific</div>
+    <div class="prompt-box">
+      <span class="subject">coffee roastery interior, Lisbon</span>, <span class="style">exposed brick, copper equipment, golden afternoon light, Portuguese tile accents</span>, <span class="style">editorial photography, warm tones</span> <span class="param">--ar 3:2</span>
+    </div>
+
+    <p>From the first round, Priya picks the image she likes most and uses <strong>/describe</strong> to extract the vocabulary Midjourney is using. She notes terms like "warm amber bokeh," "linen texture," and "shallow depth of field" to add to future prompts.</p>
+  </div>
+
+  <!-- STEP 3 -->
+  <div class="az-header" onclick="toggleAZ(this)">
+    <div class="az-step">3</div>
+    <div class="az-title">Lock in a style reference</div>
+    <div class="az-chevron">›</div>
+  </div>
+  <div class="az-body">
+    <p>After a few rounds of exploration, Priya has an image she loves. She upscales it and uses it as a <strong>--sref</strong> style reference for the rest of the project. This ensures visual consistency across all the images she generates.</p>
+
+    <div class="prompt-label">Style-locked product shot</div>
+    <div class="prompt-box">
+      <span class="subject">single-origin coffee beans in a linen bag</span>, <span class="style">warm studio light, wooden surface, shallow depth of field</span>, <span class="style">product photography</span> <span class="param">--ar 4:5 --sref [upscaled_image_url] --sw 150 --hd</span>
+    </div>
+
+    <p>The <span class="param-tag">--sw 150</span> (style weight) is above the default of 100, so the style reference shows more strongly while Midjourney keeps some freedom on composition.</p>
+    <div class="callout callout-gold">
+      <div class="callout-icon">△</div>
+      <div class="callout-body"><p>Save the style reference image URL immediately — a Discord link won't stay usable forever. Either host it yourself or use the web interface's saved image feature.</p></div>
+    </div>
+  </div>
+
+  <!-- STEP 4 -->
+  <div class="az-header" onclick="toggleAZ(this)">
+    <div class="az-step">4</div>
+    <div class="az-title">Create a brand mascot with the Edit Model</div>
+    <div class="az-chevron">›</div>
+  </div>
+  <div class="az-body">
+    <p>The brand wants a character — a fictional Kenyan coffee farmer named <strong>Amara</strong> who appears across packaging and marketing. Priya needs Amara to look consistent across many different contexts.</p>
+
+    <div class="prompt-label">Initial character design</div>
+    <div class="prompt-box">
+      <span class="subject">portrait of a Kenyan woman in her 40s, warm smile, wearing traditional Kikuyu beaded necklace</span>, <span class="style">editorial portrait photography, dappled sunlight, earthy tones</span> <span class="param">--ar 4:5 --sref [brand_style_url]</span>
+    </div>
+
+    <p>Once she has a portrait she likes, she adds it as a reference in the <strong>Edit Model</strong> and describes each new scene of Amara:</p>
+
+    <div class="prompt-label">Edit Model — new scene</div>
+    <div class="prompt-box">
+      <span class="subject">References: Amara's portrait and the brand style image.</span><br>
+      <span class="subject">Show the same woman working at a coffee roasting station</span>, <span class="style">industrial but warm space, copper machinery, natural light</span>
+    </div>
+
+    <p>She compares every result with the original portrait, because faces can drift. A real brand would also think about how it portrays a culture, and ask people who know it.</p>
+  </div>
+
+  <!-- STEP 5 -->
+  <div class="az-header" onclick="toggleAZ(this)">
+    <div class="az-step">5</div>
+    <div class="az-title">Generate packaging concepts with permutations</div>
+    <div class="az-chevron">›</div>
+  </div>
+  <div class="az-body">
+    <p>The client wants to see three different packaging directions quickly. Priya uses a permutation prompt to send all three at once:</p>
+
+    <div class="prompt-label">Permutation prompt for packaging</div>
+    <div class="prompt-box">
+      <span class="subject">specialty coffee packaging bag</span>, <span class="style">{minimal geometric, hand-illustrated botanical, bold typographic}</span> <span class="style">design, earthy colour palette, premium feel</span> <span class="param">--ar 2:3 --sref [brand_style_url]</span>
+    </div>
+
+    <p>This produces three separate image grids — one per style direction. The client picks "hand-illustrated botanical" immediately. Priya now has a clear brief for the rest of the project.</p>
+  </div>
+
+  <!-- STEP 6 -->
+  <div class="az-header" onclick="toggleAZ(this)">
+    <div class="az-step">6</div>
+    <div class="az-title">Build out the full visual library</div>
+    <div class="az-chevron">›</div>
+  </div>
+  <div class="az-body">
+    <p>With the aesthetic locked (style reference URL), the character established (Amara, via her reference image), and the packaging direction confirmed, Priya builds out the full visual library:</p>
+
+    <ul>
+      <li><strong>Website hero images</strong> — wide landscape shots of the Kenyan highlands and roastery <span class="param-tag">--ar 21:9</span></li>
+      <li><strong>Product photography</strong> — bags, cups, brewing equipment <span class="param-tag">--ar 4:5 --hd</span></li>
+      <li><strong>Social media content</strong> — square format lifestyle imagery <span class="param-tag">--ar 1:1</span></li>
+      <li><strong>Texture assets</strong> — linen, ceramic, raw wood for UI backgrounds <span class="param-tag">--tile</span></li>
+    </ul>
+
+    <p>All prompts share the same <span class="param-tag">--sref</span> URL, keeping the library visually coherent without having to describe the aesthetic from scratch every time.</p>
+
+    <div class="prompt-label">Hero website banner</div>
+    <div class="prompt-box">
+      <span class="subject">aerial view of coffee farm terraces, Kenyan highlands</span>, <span class="style">golden afternoon light, deep greens and warm earth tones</span>, <span class="style">editorial travel photography</span> <span class="param">--ar 21:9 --sref [brand_style_url] --hd</span>
+    </div>
+  </div>
+
+  <!-- STEP 7 -->
+  <div class="az-header" onclick="toggleAZ(this)">
+    <div class="az-step">7</div>
+    <div class="az-title">Animate a scene for social media</div>
+    <div class="az-chevron">›</div>
+  </div>
+  <div class="az-body">
+    <p>The client wants a short looping video for Instagram — steam rising from a coffee cup in morning light. Priya uses image-to-video generation:</p>
+
+    <ol>
+      <li>She generates a still using her brand style reference: a ceramic cup on a wooden surface, soft backlight, steam visible</li>
+      <li>She upscales the best result to high resolution</li>
+      <li>She presses "Animate" on the image</li>
+      <li>She chooses low motion and writes "slow drift, steam rising" to avoid abrupt movement</li>
+    </ol>
+
+    <p>The output is a 5-second clip with no sound. She turns on loop, adds audio in a video editor if needed, and exports for Instagram.</p>
+    <div class="callout">
+      <div class="callout-icon">◈</div>
+      <div class="callout-body"><p>Video works best when the motion is ambient (smoke, water, fabric, wind) rather than complex character action. To show Amara moving, make her still first, then animate it gently.</p></div>
+    </div>
+  </div>
+
+  <!-- STEP 8 -->
+  <div class="az-header" onclick="toggleAZ(this)">
+    <div class="az-step">8</div>
+    <div class="az-title">Export and hand off</div>
+    <div class="az-chevron">›</div>
+  </div>
+  <div class="az-body">
+    <p>From midjourney.com, Priya downloads the final images from her gallery. For large uses she runs the 4K upscaler on the chosen ones first.</p>
+
+    <p>She notes the key metadata for every image in the handoff document: the prompt, parameters used, the style reference URL, and the model version. This means the client (or a future designer) can return and generate consistent additional imagery later.</p>
+
+    <div class="callout callout-gold">
+      <div class="callout-icon">△</div>
+      <div class="callout-body"><p><strong>Commercial usage check:</strong> Verdana Coffee Co. is a fictional startup with no revenue yet. Under Midjourney's Terms, the Standard plan covers commercial use for companies under $1M annual revenue. Priya confirms this and notes it in the project files.</p></div>
+    </div>
+
+    <p>In this story the project takes a few hours of generation and iteration, mostly in Relax mode, with Fast mode for the finals. It fits well within one month of Standard.</p>
+  </div>
+
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     TAB: PRICING
+═══════════════════════════════════════════ -->
+<div id="tab-pricing" class="tab-content">
+<div class="container">
+
+  <div class="section-label">Plans</div>
+  <h2>What you're paying for</h2>
+  <p>There is no free plan for new users. Plans are billed monthly or yearly (20% cheaper). Prices are in US dollars, checked December 2026.</p>
+
+  <div class="pricing-grid">
+    <div class="pricing-card">
+      <div class="plan-name">Basic</div>
+      <div class="plan-price">$10<sub>/mo</sub></div>
+      <div class="plan-period">$96/year · ~3.3 GPU hours</div>
+      <ul class="plan-features">
+        <li>Fast mode only — no Relax</li>
+        <li>~200 SD prompts/month</li>
+        <li>Web and Discord access</li>
+        <li>No Stealth mode</li>
+        <li>Personal gallery</li>
+      </ul>
+    </div>
+    <div class="pricing-card featured">
+      <div class="plan-name">Standard</div>
+      <div class="plan-price">$30<sub>/mo</sub></div>
+      <div class="plan-period">$288/year · ~15 GPU hours</div>
+      <ul class="plan-features">
+        <li>Fast + unlimited Relax mode</li>
+        <li>~900 SD prompts in Fast, unlimited images in Relax</li>
+        <li>Web and Discord access</li>
+        <li>No Stealth mode</li>
+        <li>3 concurrent Fast jobs</li>
+      </ul>
+    </div>
+    <div class="pricing-card">
+      <div class="plan-name">Pro</div>
+      <div class="plan-price">$60<sub>/mo</sub></div>
+      <div class="plan-period">$576/year · ~30 GPU hours</div>
+      <ul class="plan-features">
+        <li>Fast + unlimited Relax mode</li>
+        <li>Stealth mode included</li>
+        <li>12 concurrent Fast jobs</li>
+        <li>Relax mode for SD video too</li>
+        <li>Required for &gt;$1M revenue companies</li>
+      </ul>
+    </div>
+    <div class="pricing-card highlight">
+      <div class="plan-name">Mega</div>
+      <div class="plan-price">$120<sub>/mo</sub></div>
+      <div class="plan-period">$1152/year · ~60 GPU hours</div>
+      <ul class="plan-features">
+        <li>Fast + unlimited Relax mode</li>
+        <li>Stealth mode included</li>
+        <li>All Pro features</li>
+        <li>Priority queue access</li>
+        <li>Maximum concurrent jobs</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>What's actually worth paying for?</h3>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Feature</th><th>Why it matters</th><th>Plan needed</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Relax mode</td>
+          <td>Unlimited images with a wait — essential for iterative work without burning through a budget</td>
+          <td>Standard and above</td>
+        </tr>
+        <tr>
+          <td>Stealth mode</td>
+          <td>Your images and prompts are not visible to the public community gallery — important for unreleased client work</td>
+          <td>Pro and above</td>
+        </tr>
+        <tr><td>Relax video</td><td>Animate SD video without using Fast hours</td><td>Pro and above</td></tr>
+        <tr>
+          <td>Concurrent jobs</td>
+          <td>Run multiple generations simultaneously — speeds up exploration workflows significantly</td>
+          <td>Standard: 3 · Pro: 12</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Commercial usage rules</h3>
+  <p>The plan you need depends on how your organisation uses the images and its size:</p>
+
+  <div class="card card-coral">
+    <h3>If your company earns more than $1M USD/year</h3>
+    <p>You must be on the <strong>Pro or Mega plan</strong> for commercial use. Using Midjourney images commercially on Basic or Standard above this threshold breaks the Terms of Service.</p>
+  </div>
+
+  <div class="callout">
+    <div class="callout-icon">◈</div>
+    <div class="callout-body">
+      <p><strong>Copyright status of outputs:</strong> Midjourney grants you broad usage rights under all paid plans. However, the broader legal question of whether AI-generated images can be copyrighted remains unresolved in most jurisdictions. Practically, you can use them commercially — just don't claim authorship in contexts where it legally matters, and watch this space as case law develops.</p>
+    </div>
+  </div>
+
+  <h3>Fast vs Relax mode — the key distinction</h3>
+  <p><strong>Fast mode</strong> uses your plan's dedicated GPU hours. It's instant — your job goes to the front of the queue. When you run out, either switch to Relax or buy more Fast hours at $4/hour.</p>
+  <p><strong>Relax mode</strong> queues your job in a lower-priority pool. Wait times vary from a few seconds to a few minutes depending on server load. For non-urgent work, Relax mode makes Standard plan essentially unlimited — you can run hundreds of exploratory generations without worrying about the bill.</p>
+
+  <div class="callout callout-gold">
+    <div class="callout-icon">△</div>
+    <div class="callout-body">
+      <p><strong>Recommendation for beginners:</strong> Start on Standard. The unlimited Relax mode changes how you work — you stop rationing generations and start iterating freely, which is how you actually learn the tool quickly. Basic plan's lack of Relax mode creates artificial scarcity that slows down skill development.</p>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<p style="max-width:860px;margin:24px auto;padding:0 20px;font-size:.8rem;opacity:.7">Checked December 2026 against Midjourney documentation and recent third-party summaries. Features change quickly; confirm prices and settings before you subscribe.</p>
 <script>
   function switchTab(id) {
     document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
